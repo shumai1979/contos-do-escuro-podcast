@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Contos do Escuro</title>
+  <link>https://www.youtube.com/@contos.do.escuro</link>
+  <atom:link href="https://shumai1979.github.io/contos-do-escuro-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>pt-br</language>
+  <description>Toda noite, uma história para não dormir. Lendas do folclore brasileiro, casos assombrados e histórias de terror que passam de geração em geração: da Mula Sem Cabeça à Loira do Banheiro, do Curupira à Matinta Pereira. Apague a luz, coloque os fones e venha ouvir os Contos do Escuro. Narração com voz sintética.</description>
+  <itunes:summary>Toda noite, uma história para não dormir. Lendas do folclore brasileiro, casos assombrados e histórias de terror que passam de geração em geração: da Mula Sem Cabeça à Loira do Banheiro, do Curupira à Matinta Pereira. Apague a luz, coloque os fones e venha ouvir os Contos do Escuro. Narração com voz sintética.</itunes:summary>
+  <itunes:author>Contos do Escuro</itunes:author>
+  <itunes:owner><itunes:name>Contos do Escuro</itunes:name></itunes:owner>
+  <itunes:image href="https://shumai1979.github.io/contos-do-escuro-podcast/cover.jpg"/>
+  <image><url>https://shumai1979.github.io/contos-do-escuro-podcast/cover.jpg</url><title>Contos do Escuro</title><link>https://www.youtube.com/@contos.do.escuro</link></image>
+  <itunes:category text="Fiction"><itunes:category text="Drama"/></itunes:category>
+  <itunes:category text="Society &amp; Culture"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <copyright>© Contos do Escuro</copyright>
+  <item>
+    <title>ROMÃOZINHO: o menino que não morre trouxe o meu almoço</title>
+    <description>A lenda do Romãozinho contada como história de terror. Em 1958, no norte de Goiás, um menino desconhecido leva o almoço a um lavrador. Dentro da lata, só ossos. E uma mentira que já tinha matado uma mulher.
+
+A lenda do Romãozinho é da região de Pedro Afonso, hoje Tocantins. Ouça de luz apagada, até as duas últimas palavras.
+
+🎧 Audiolivro &quot;Lendas de Terror do Brasil&quot;: https://cesaricf.gumroad.com/l/lendas
+🎧 Audiolivro &quot;Clássicos do Terror Mundial&quot;: https://cesaricf.gumroad.com/l/classicos
+▶️ Também em vídeo no YouTube: Contos do Escuro
+
+Narração com voz sintética. Lendas do folclore e histórias de ficção.</description>
+    <itunes:summary>A lenda do Romãozinho contada como história de terror. Em 1958, no norte de Goiás, um menino desconhecido leva o almoço a um lavrador. Dentro da lata, só ossos. E uma mentira que já tinha matado uma mulher.
+
+A lenda do Romãozinho é da região de Pedro Afonso, hoje Tocantins. Ouça de luz apagada, até as duas últimas palavras.
+
+🎧 Audiolivro &quot;Lendas de Terror do Brasil&quot;: https://cesaricf.gumroad.com/l/lendas
+🎧 Audiolivro &quot;Clássicos do Terror Mundial&quot;: https://cesaricf.gumroad.com/l/classicos
+▶️ Também em vídeo no YouTube: Contos do Escuro
+
+Narração com voz sintética. Lendas do folclore e histórias de ficção.</itunes:summary>
+    <enclosure url="https://github.com/shumai1979/contos-do-escuro-podcast/releases/download/episodios/c4Lx5bklQmM.mp3" length="5395269" type="audio/mpeg"/>
+    <guid isPermaLink="false">yt-c4Lx5bklQmM</guid>
+    <pubDate>Tue, 15 Dec 2026 23:00:01 +0000</pubDate>
+    <itunes:duration>0:07:30</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <link>https://www.youtube.com/watch?v=c4Lx5bklQmM</link>
+  </item>
+  <item>
+    <title>AS REGRAS DA FAZENDA: o vigia noturno que contou o gado duas vezes</title>
+    <description>Vigia noturno numa fazenda isolada no cerrado de Goiás. Na parede da guarita, uma folha com nove regras. A nona foi rasgada. E a terceira diz: se contar trinta e dois, não conte de novo.
+
+Ouça de luz apagada, até o fim.
+
+🎧 Audiolivro &quot;Lendas de Terror do Brasil&quot;: https://cesaricf.gumroad.com/l/lendas
+🎧 Audiolivro &quot;Clássicos do Terror Mundial&quot;: https://cesaricf.gumroad.com/l/classicos
+▶️ Também em vídeo no YouTube: Contos do Escuro
+
+Narração com voz sintética. Lendas do folclore e histórias de ficção.</description>
+    <itunes:summary>Vigia noturno numa fazenda isolada no cerrado de Goiás. Na parede da guarita, uma folha com nove regras. A nona foi rasgada. E a terceira diz: se contar trinta e dois, não conte de novo.
+
+Ouça de luz apagada, até o fim.
+
+🎧 Audiolivro &quot;Lendas de Terror do Brasil&quot;: https://cesaricf.gumroad.com/l/lendas
+🎧 Audiolivro &quot;Clássicos do Terror Mundial&quot;: https://cesaricf.gumroad.com/l/classicos
+▶️ Também em vídeo no YouTube: Contos do Escuro
+
+Narração com voz sintética. Lendas do folclore e histórias de ficção.</itunes:summary>
+    <enclosure url="https://github.com/shumai1979/contos-do-escuro-podcast/releases/download/episodios/Gh6roimRgn4.mp3" length="6683628" type="audio/mpeg"/>
+    <guid isPermaLink="false">yt-Gh6roimRgn4</guid>
+    <pubDate>Sat, 12 Dec 2026 23:00:40 +0000</pubDate>
+    <itunes:duration>0:09:17</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:episodeType>full</itunes:episodeType>
+    <link>https://www.youtube.com/watch?v=Gh6roimRgn4</link>
+  </item>
+</channel>
+</rss>
