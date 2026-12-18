@@ -8,7 +8,7 @@
   <description>Toda noite, uma história para não dormir. Lendas do folclore brasileiro, casos assombrados e histórias de terror que passam de geração em geração: da Mula Sem Cabeça à Loira do Banheiro, do Curupira à Matinta Pereira. Apague a luz, coloque os fones e venha ouvir os Contos do Escuro. Narração com voz sintética.</description>
   <itunes:summary>Toda noite, uma história para não dormir. Lendas do folclore brasileiro, casos assombrados e histórias de terror que passam de geração em geração: da Mula Sem Cabeça à Loira do Banheiro, do Curupira à Matinta Pereira. Apague a luz, coloque os fones e venha ouvir os Contos do Escuro. Narração com voz sintética.</itunes:summary>
   <itunes:author>Contos do Escuro</itunes:author>
-  <itunes:owner><itunes:name>Contos do Escuro</itunes:name></itunes:owner>
+  <itunes:owner><itunes:name>Contos do Escuro</itunes:name><itunes:email>contosdoescuro.podcast@gmail.com</itunes:email></itunes:owner>
   <itunes:image href="https://shumai1979.github.io/contos-do-escuro-podcast/cover.jpg"/>
   <image><url>https://shumai1979.github.io/contos-do-escuro-podcast/cover.jpg</url><title>Contos do Escuro</title><link>https://www.youtube.com/@contos.do.escuro</link></image>
   <itunes:category text="Fiction"><itunes:category text="Drama"/></itunes:category>
